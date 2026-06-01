@@ -1,0 +1,472 @@
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.35),
+        rgba(0,0,0,0.35)
+    ),
+    url('../images/closet.png');
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+
+    min-height:100vh;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 50px;
+
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav h1{
+    color:white;
+    font-size:32px;
+}
+
+nav div{
+    display:flex;
+    align-items:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#bfdbfe;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero{
+    width:700px;
+    max-width:90%;
+
+    margin:120px auto;
+
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(12px);
+
+    padding:50px;
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+.hero h2{
+    color:white;
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    color:white;
+    font-size:22px;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.hero-buttons{
+    margin-top:30px;
+}
+
+.hero-buttons button{
+    margin:10px;
+}
+
+/* =========================
+   FEATURES
+========================= */
+
+.features{
+    width:90%;
+    margin:50px auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+
+    padding:25px;
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#555;
+}
+
+/* =========================
+   FORM CONTAINER
+========================= */
+
+.form-container,
+.auth-box{
+    width:500px;
+    max-width:90%;
+
+    margin:50px auto;
+
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,0.2);color:white;
+    padding:35px;
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.form-container h2,
+.auth-box h2{
+    text-align:center;
+    color:#1e3a8a;
+    margin-bottom:20px;
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+input,
+textarea,
+select{
+    width:100%;
+
+    padding:14px;
+    margin:10px 0;
+
+    border:1px solid #d1d5db;
+    border-radius:12px;
+
+    font-size:16px;
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+    outline:none;
+    border-color:#2563eb;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+button{
+    background:#2563eb;
+    color:white;
+
+    border:none;
+
+    padding:14px 24px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:16px;
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+/* =========================
+   WARDROBE
+========================= */
+
+.clothes-grid{
+    width:90%;
+    margin:40px auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.clothes-card{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,0.2);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+.clothes-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.clothes-card h3{
+    color:#1e3a8a;
+    padding:15px;
+}
+
+.clothes-card p{
+    color:#555;
+    padding:0 15px 15px;
+}
+
+.clothes-card form{
+    padding:15px;
+}
+
+
+
+/* =========================
+   TABLES
+========================= */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th{
+    background:#2563eb;
+    color:white;
+    padding:12px;
+}
+
+table td{
+    padding:10px;
+    background:white;
+    border:1px solid #ddd;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    text-align:center;
+    color:white;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav div{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero{
+        width:90%;
+        padding:30px;
+    }
+
+    .hero h2{
+        font-size:34px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+    .form-container,
+    .auth-box{
+        width:90%;
+    }
+
+}
+
+.page-container{
+    width:95%;
+    margin:20px auto;
+    display:flex;
+    gap:25px;
+    align-items:flex-start;
+}
+
+.left-panel{
+    width:320px;
+    min-width:320px;
+}
+
+.right-panel{
+    flex:1;
+}
+
+.form-card{
+   background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,0.2);
+
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+
+    color:white;
+}
+
+.wardrobe-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.section-title{
+    color:white;
+    margin:0;
+}
+
+.search-box{
+    width:280px;
+    padding:12px;
+}
+
+.wardrobe-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+    gap:20px;
+}
+
+.wardrobe-card{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,0.2);
+    color:white;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.wardrobe-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.wardrobe-card h3{
+    padding:10px;
+}
+
+.wardrobe-card p{
+    padding:0 10px 10px;
+}
+
+@media(max-width:900px){
+
+    .page-container{
+        flex-direction:column;
+    }
+
+    .left-panel{
+        width:100%;
+    }
+}
+
+
+.start-btn{
+    animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+    0%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.08);
+    }
+    100%{
+        transform:scale(1);
+    }
+}
+
+/* Background Zoom */
+
+body{
+    animation:bgPan 15s ease-in-out infinite alternate;
+}
+
+@keyframes bgPan{
+    0%{
+        background-size:110%;
+        background-position:center center;
+    }
+
+    50%{
+        background-size:120%;
+        background-position:center top;
+    }
+
+    100%{
+        background-size:110%;
+        background-position:center center;
+    }
+}
